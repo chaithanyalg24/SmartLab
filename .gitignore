@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+smartlab.db
+smartlab.db-shm
+smartlab.db-wal
